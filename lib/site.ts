@@ -1,4 +1,4 @@
-const fallbackSiteUrl = "https://site-creator-vinext-starter.vitor-fcosta.workers.dev";
+const fallbackSiteUrl = "https://draclaudiabonavoglia.com.br";
 
 function normalizeSiteUrl(value: string) {
   return value.replace(/\/$/, "");
